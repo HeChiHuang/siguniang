@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="description" content="两个人的旅行攻略：行程、门票、交通，每条都带来源。" />
+  <title>旅行攻略</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="旅行攻略" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="phone" id="phone">
+    <header>
+      <div>
+        <div class="h-title" id="pageTitle">旅行攻略</div>
+        <div class="h-sub" id="pageSub">加载中…</div>
+      </div>
+      <button class="gear" id="btnReload" title="刷新数据">⟳</button>
+    </header>
+
+    <main id="main">
+      <section class="screen active" id="screen-guide"></section>
+      <section class="screen" id="screen-library"></section>
+      <section class="screen" id="screen-plan"></section>
+      <section class="screen" id="screen-me"></section>
+    </main>
+
+    <nav class="tabbar" id="tabbar">
+      <button class="tab active" data-screen="guide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6.5 12 4l8 2.5v11L12 20l-8-2.5v-11Z" stroke-linejoin="round"/><path d="M12 4v16"/></svg>
+        攻略
+      </button>
+      <button class="tab" data-screen="library">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+        地点
+      </button>
+      <button class="tab" data-screen="plan">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
+        行程
+      </button>
+      <button class="tab" data-screen="me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5" stroke-linecap="round"/></svg>
+        我的
+      </button>
+    </nav>
+
+    <div class="backdrop" id="backdrop"></div>
+    <div class="sheet" id="sheet">
+      <div class="grab"></div>
+      <div id="sheetContent"></div>
+    </div>
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

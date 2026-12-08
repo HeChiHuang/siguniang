@@ -1,0 +1,1205 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-08",
+    "source": "小红书 · 41 篇候选 · 22 篇入选",
+    "version": "2026.12.08"
+  },
+  "trip": {
+    "id": "siguniang-2026-12",
+    "title": "四姑娘山",
+    "subtitle": "成都出发 · 2天1晚 · 双桥沟 + 长坪沟",
+    "eyebrow": "SIGUNIANG · 2D1N",
+    "dateRange": "12月 · 2天1晚",
+    "days": 2,
+    "people": 2,
+    "budgetPerPerson": 540,
+    "noteCount": 22
+  },
+  "days": [
+    {
+      "n": 1,
+      "date": "",
+      "title": "成都 → 四姑娘山镇 → 双桥沟",
+      "stops": [
+        {
+          "time": "06:40",
+          "kind": "交通",
+          "title": "成都出发 · 景区直通车",
+          "facts": [
+            {
+              "text": "¥68/人"
+            },
+            {
+              "text": "4–5 小时"
+            },
+            {
+              "text": "春熙路 7:00 发车"
+            }
+          ],
+          "note": "直通车在春熙路、新南门、茶店子都有上车点，去程坐左边能看雪山。堵车时可能 5–6 小时，带点吃的。",
+          "sources": [
+            "6ad45d1c0000000026023fdf",
+            "6ac224cc0000000014038318"
+          ]
+        },
+        {
+          "time": "12:00",
+          "kind": "住宿",
+          "title": "四姑娘山镇 · 民宿放行李",
+          "facts": [
+            {
+              "text": "¥220/晚"
+            },
+            {
+              "text": "镇上海拔 3200m"
+            }
+          ],
+          "note": "先办入住、动作放慢。氧气瓶在成都用外卖买更便宜，镇上买贵一倍。",
+          "sources": [
+            "6b030e8b000000002b033aab",
+            "687887b1000000002400ea08"
+          ]
+        },
+        {
+          "time": "13:00",
+          "kind": "景点",
+          "tone": "green",
+          "title": "双桥沟（观光车直达红杉林）",
+          "facts": [
+            {
+              "text": "淡季两沟联票 ¥110/人",
+              "ticket": true
+            },
+            {
+              "text": "观光车约 ¥90/人",
+              "ticket": true
+            },
+            {
+              "text": "冬季入园 8:30–15:00"
+            }
+          ],
+          "note": "观光车直接坐到终点红杉林（3840m），再一站站往下玩。12/1 起双桥沟单买门票 50 + 观光车 70，两沟联票 110 更划算；布达拉峰往红杉林步行 1 公里是珠噶纳措。想玩漂流多留 1 小时。",
+          "sources": [
+            "6aec7dee00000000190005ed",
+            "6b1136810000000014018b5f"
+          ]
+        },
+        {
+          "time": "17:30",
+          "kind": "景点",
+          "tone": "green",
+          "title": "猫鼻梁 · 日照金山",
+          "facts": [
+            {
+              "text": "包车往返"
+            },
+            {
+              "text": "日落前 1 小时到"
+            }
+          ],
+          "note": "镇上到猫鼻梁不好打车，提前让民宿老板帮忙联系师傅，往返约 100 元。",
+          "source": "6a3ce77d00000000060358bd"
+        },
+        {
+          "time": "19:00",
+          "kind": "吃饭",
+          "title": "镇上 · 藏式火锅",
+          "facts": [
+            {
+              "text": "人均 ¥60–80"
+            }
+          ],
+          "note": "周周推荐的本地藏式火锅，镇上步行可达，冷天吃很顶。",
+          "source": "6a3ce77d00000000060358bd"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "date": "",
+      "title": "长坪沟 → 返回成都",
+      "stops": [
+        {
+          "time": "08:30",
+          "kind": "景点",
+          "tone": "green",
+          "title": "长坪沟 · 栈道徒步",
+          "facts": [
+            {
+              "text": "含在联票里",
+              "ticket": true
+            },
+            {
+              "text": "观光车 ¥20/人",
+              "ticket": true
+            },
+            {
+              "text": "冬季 8:30–14:30 入园"
+            }
+          ],
+          "note": "观光车到喇嘛寺，栈道走到枯树滩约 40 分钟；体力好再往木骡子。海拔 3200m 起，慢走别跑跳。",
+          "sources": [
+            "6aafbfff000000001001e389",
+            "6b1136810000000014018b5f"
+          ]
+        },
+        {
+          "time": "13:00",
+          "kind": "吃饭",
+          "title": "镇上午餐 + 取行李",
+          "facts": [
+            {
+              "text": "人均 ¥40"
+            }
+          ],
+          "note": "赶车前留 40 分钟，回民宿拿寄存的行李。",
+          "source": "69148e74000000001b026768"
+        },
+        {
+          "time": "16:00",
+          "kind": "返程",
+          "title": "四姑娘山镇 → 成都",
+          "facts": [
+            {
+              "text": "¥68–95/人"
+            },
+            {
+              "text": "4–5 小时"
+            },
+            {
+              "text": "末班约 17:30"
+            }
+          ],
+          "note": "返程票提前一天买，17:30 是常见末班。节假日会加车，但别赌。",
+          "sources": [
+            "6ad45d1c0000000026023fdf",
+            "69f5bd33000000003601908f"
+          ]
+        }
+      ]
+    }
+  ],
+  "budget": [
+    {
+      "label": "交通",
+      "amount": 272,
+      "color": "#D9604A"
+    },
+    {
+      "label": "门票",
+      "amount": 400,
+      "color": "#3E7B6C"
+    },
+    {
+      "label": "住宿",
+      "amount": 220,
+      "color": "#B98A2E"
+    },
+    {
+      "label": "餐饮",
+      "amount": 180,
+      "color": "#8A7FB8"
+    }
+  ],
+  "links": [
+    {
+      "icon": "🎫",
+      "title": "门票 ·「阿坝旅游」小程序",
+      "sub": "淡季两沟联票 ¥110/人，12/31 前，不含观光车",
+      "copy": "阿坝旅游"
+    },
+    {
+      "icon": "🚌",
+      "title": "直通车购票",
+      "sub": "携程/美团搜「四姑娘山直通车」，¥50–68",
+      "copy": "四姑娘山直通车"
+    },
+    {
+      "icon": "🚄",
+      "title": "12306 · 景区直通车",
+      "sub": "有人在 12306 买到 ¥120 商务直通车",
+      "href": "https://www.12306.cn/"
+    },
+    {
+      "icon": "🗺",
+      "title": "高德导航 · 四姑娘山镇",
+      "sub": "点开直接调起地图",
+      "href": "https://uri.amap.com/search?keyword=%E5%9B%9B%E5%A7%91%E5%A8%98%E5%B1%B1%E9%95%87"
+    },
+    {
+      "icon": "🌄",
+      "title": "高德导航 · 猫鼻梁",
+      "sub": "看日照金山的位置",
+      "href": "https://uri.amap.com/search?keyword=%E7%8C%AB%E9%BC%BB%E6%A2%81"
+    }
+  ],
+  "checklist": [
+    "双桥沟 · 红杉林",
+    "布达拉峰 → 珠噶纳措",
+    "双桥沟漂流",
+    "猫鼻梁 · 日照金山",
+    "长坪沟 · 枯树滩",
+    "镇上 · 藏式火锅"
+  ],
+  "tips": [
+    {
+      "icon": "⏰",
+      "title": "冬季入园时间",
+      "text": "12/1–3/31：双桥沟 8:30–15:00，长坪沟、海子沟 8:30–14:30，别按旺季的时间安排。"
+    },
+    {
+      "icon": "🎫",
+      "title": "淡季票价",
+      "text": "12/1 起双桥沟门票 50 + 观光车 70；两沟联票 110（不含观光车），三沟 150。以「阿坝旅游」小程序当天价为准。"
+    },
+    {
+      "icon": "❄️",
+      "title": "想看雪",
+      "text": "12 月初经常没雪。出发前打电话问民宿老板最近雪况；漂流 12 月上旬还在开。"
+    }
+  ],
+  "notes": [
+    {
+      "id": "6ae3903a0000000035017428",
+      "title": "四姑娘山一定要玩2天",
+      "author": "狸花硬拉",
+      "likes": 215,
+      "category": "2天1晚",
+      "tags": [
+        "双桥沟",
+        "长坪沟",
+        "行李寄存"
+      ],
+      "summary": "双桥沟 3.5 小时速通、长坪沟徒步一整天。双桥沟的海子倒影和公路很出片，长坪沟雪山看到饱；门口丰巢可寄存行李，4 小时 12 元。",
+      "url": "https://www.xiaohongshu.com/explore/6ae3903a0000000035017428?xsec_token=ABWjd5NwtfR9sBtiG6foN8QO6BXEuQaKGmT4a_ddquCGw=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6ae3903a0000000035017428?type=normal",
+      "cover": "data/img/6ae3903a0000000035017428.jpg",
+      "gradient": [
+        "#4C6B7A",
+        "#8AA39B"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "东哥逛泉州",
+          "content": "已去无悔！",
+          "likes": 2
+        },
+        {
+          "author": "粥加加加鱼",
+          "content": "马上出发！请问您是几点出发然后三点到的双沟桥呀",
+          "likes": 1
+        },
+        {
+          "author": "开心小米周",
+          "content": "姐妹是买的这种直通车吗？",
+          "likes": 0
+        },
+        {
+          "author": "夸美纽斯",
+          "content": "请问一下你是周末去的嘛",
+          "likes": 0
+        },
+        {
+          "author": "vitacream",
+          "content": "姐妹 6点15还有车从人参果坪到景区大门吗",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "69f5bd33000000003601908f",
+      "title": "四姑娘山2天1晚⛰️2人不包车拿下！",
+      "author": "苏米米_cindyhk",
+      "likes": 212,
+      "category": "交通",
+      "tags": [
+        "不包车",
+        "商务小巴",
+        "班次"
+      ],
+      "summary": "两人不包车：去程茶店子 9 人商务小巴 120 元/人，回程在长坪沟上车坐大巴 81 元/人，下午 2 点出发也不赶。",
+      "url": "https://www.xiaohongshu.com/explore/69f5bd33000000003601908f?xsec_token=ABP98npKB5MfucEU51To9NHdQ8w0lkShOg5kAwL88us3M=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/69f5bd33000000003601908f?type=normal",
+      "cover": "data/img/69f5bd33000000003601908f.jpg",
+      "gradient": [
+        "#B98A2E",
+        "#E0C48A"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "喵喵酱",
+          "content": "哇好棒，我要收藏你这个！你是住哪里呀",
+          "likes": 1
+        },
+        {
+          "author": "爱phone",
+          "content": "请问下午走的车哪里订的哇",
+          "likes": 1
+        },
+        {
+          "author": "燕子",
+          "content": "请问往返的公共交通在哪个平台订的，谢谢啦",
+          "likes": 0
+        },
+        {
+          "author": "淇淇",
+          "content": "这个是跟团吗？多少一个人啊",
+          "likes": 0
+        },
+        {
+          "author": "凡人一个",
+          "content": "你好，礼貌问一下，茶店子客运站买票，是买到哪个站哪里下车呢？",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6abdfbd9000000001c02dd48",
+      "title": "🏔️✨四姑娘山两日深度游｜一次性走完三条沟",
+      "author": "过期的秋刀鱼",
+      "likes": 23,
+      "category": "2天1晚",
+      "tags": [
+        "海子沟",
+        "珠噶纳措",
+        "三沟"
+      ],
+      "summary": "两日三沟的走法：Day1 上午双桥沟、下午海子沟，Day2 长坪沟。布达拉峰往红杉林步行 1 公里能到珠噶纳措，湖面映雪山。",
+      "url": "https://www.xiaohongshu.com/explore/6abdfbd9000000001c02dd48?xsec_token=ABkjXLGO_Tuwdh-ttu97o4NyvAWosF7fDtZLPXnkruIpY=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6abdfbd9000000001c02dd48?type=normal",
+      "cover": "data/img/6abdfbd9000000001c02dd48.jpg",
+      "gradient": [
+        "#3E7B6C",
+        "#93BFAF"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "Lady of Lake",
+          "content": "你是公共交通过去玩的吗？",
+          "likes": 0
+        },
+        {
+          "author": "新密的",
+          "content": "我的计划行程和您高度一致，我想第一天早上去海子沟，中午去双桥沟，不知道是否合理？求教",
+          "likes": 0
+        },
+        {
+          "author": "一脸好奇",
+          "content": "休息这么久？",
+          "likes": 0
+        },
+        {
+          "author": "Ian_oo",
+          "content": "好能写",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "687887b1000000002400ea08",
+      "title": "成都-四姑娘山两天300r攻略（学生版）",
+      "author": "小阿书本（许嵩见过版）",
+      "likes": 3311,
+      "category": "2天1晚",
+      "tags": [
+        "省钱",
+        "学生党",
+        "住宿"
+      ],
+      "summary": "学生党 300 多元两天：春熙路 7 点出发 35 元，返程 20 元，住双桥沟口 80 元两人，门票合计 165 元。",
+      "url": "https://www.xiaohongshu.com/explore/687887b1000000002400ea08?xsec_token=AB591gLIetobBLNkPINqknFOEAZaCetglsNAjNl85W5aU=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/687887b1000000002400ea08?type=normal",
+      "cover": "data/img/687887b1000000002400ea08.jpg",
+      "gradient": [
+        "#5B6E8C",
+        "#A9BBD0"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "小阿书本（许嵩见过版）",
+          "content": "所有消费 门票合计165 交通 成都往返55 长-双桥沟15 住宿均40 盖饭➕蛋 22药物氧气人均15 泡面水零食算15 合计328",
+          "likes": 24
+        },
+        {
+          "author": "momo",
+          "content": "住宿为什么那么便宜现在是不是涨价了",
+          "likes": 7
+        },
+        {
+          "author": "小阿书本（许嵩见过版）",
+          "content": "去程七点发车十二点多到的 回程五点双桥沟发车到长坪沟等了10min 晚上九点半左右到的成都一品天下地铁站 开车时间远 往返的中途都会在那个熊猫驿站休息20min 这个位置大概在成都上熊猫大道没多久以后 这个20min休息好像是强制的 为行车安全 因为有仪器提示休息已满20min",
+          "likes": 11
+        },
+        {
+          "author": "Cherry红豆沙",
+          "content": "长坪沟你进去徒步了吗？",
+          "likes": 1
+        },
+        {
+          "author": "薛晓晓晓烊",
+          "content": "老师想请问一下具体的交通选择和购买方式，我搜了一下春熙路没有直达四姑娘山的诶，谢谢老师",
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "6a3ce77d00000000060358bd",
+      "title": "成都出发|四姑娘山2天游玩攻略✨真实不赶路",
+      "author": "周周野生录",
+      "likes": 419,
+      "category": "2天1晚",
+      "tags": [
+        "不赶路",
+        "猫鼻梁",
+        "藏式火锅"
+      ],
+      "summary": "松弛版两天：Day1 双桥沟 + 猫鼻梁日照金山 + 藏式火锅，Day2 长坪沟轻徒步后返程。自驾约 4.5 小时，山路多。",
+      "url": "https://www.xiaohongshu.com/explore/6a3ce77d00000000060358bd?xsec_token=ABUONJhteyM0-hbVbAImVvLy2pk82dM8bQ-WJly2pEF4s=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6a3ce77d00000000060358bd?type=normal",
+      "cover": "data/img/6a3ce77d00000000060358bd.jpg",
+      "gradient": [
+        "#8C5B4C",
+        "#C7A08F"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "大路路🚀",
+          "content": "请问现在成都去双桥沟的自路况怎么样呢？安全吗？有没有塌方什么的？",
+          "likes": 1
+        },
+        {
+          "author": "西瓜不是瓜🥕🥕",
+          "content": "博主，请问您住的哪个酒店？能不能推荐一下",
+          "likes": 0
+        },
+        {
+          "author": "吕太阳",
+          "content": "这个是报团吗",
+          "likes": 0
+        },
+        {
+          "author": "echo",
+          "content": "第二天逛完大概几点能到市里呢？",
+          "likes": 0
+        },
+        {
+          "author": "阿彬彬",
+          "content": "想问一下住四姑娘山镇那边会高反嘛",
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "6b030e8b000000002b033aab",
+      "title": "成都-四姑娘山两天一夜不早起老年版",
+      "author": "张小小的主人",
+      "likes": 1,
+      "category": "交通",
+      "tags": [
+        "保姆车",
+        "不早起",
+        "氧气瓶"
+      ],
+      "summary": "不早起版：携程订 8:10 的 3+1 保姆车 68 元/人，座位舒服有充电口；氧气瓶提前在外卖买更便宜。",
+      "url": "https://www.xiaohongshu.com/explore/6b030e8b000000002b033aab?xsec_token=AByI4ftol1099NCLNnXdKiX3J582pZavcH6tVCQ8smon4=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b030e8b000000002b033aab?type=normal",
+      "cover": null,
+      "gradient": [
+        "#6B5B8C",
+        "#B4A6CE"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "Alano",
+          "content": "请问订的景区内的哪一家酒店呀",
+          "likes": 1
+        },
+        {
+          "author": "贝果好吃",
+          "content": "几点上车的 ？？ 下午两点才到啊！！",
+          "likes": 0
+        },
+        {
+          "author": "morning",
+          "content": "坐大巴会晕车不，去九寨沟2个小时都晕死了，吃了晕车药也没啥效果",
+          "likes": 0
+        },
+        {
+          "author": "睡个懒觉",
+          "content": "博主需要戴墨镜吗",
+          "likes": 0
+        },
+        {
+          "author": "李恶棍",
+          "content": "谢谢，很有帮助",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6aafbfff000000001001e389",
+      "title": "四姑娘山双桥沟&长坪沟懒人攻略",
+      "author": "Lynn",
+      "likes": 1291,
+      "category": "2天1晚",
+      "tags": [
+        "联票",
+        "双桥沟",
+        "长坪沟"
+      ],
+      "summary": "阿坝旅游小程序买双桥+长坪联票 200 元（含观光车），两天各玩一条沟。双桥全程摆渡车、可玩性强；长坪就是很长很长的栈道。",
+      "url": "https://www.xiaohongshu.com/explore/6aafbfff000000001001e389?xsec_token=ABAdb8r8-tmkmkYVE5oC6rI0Rr5oQXhhQUTIc36Uh6c6A=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6aafbfff000000001001e389?type=normal",
+      "cover": "data/img/6aafbfff000000001001e389.jpg",
+      "gradient": [
+        "#4E7356",
+        "#A3C09A"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "Lynn",
+          "content": "太赞了",
+          "likes": 4
+        },
+        {
+          "author": "Fairy",
+          "content": "我觉得长坪沟景色比双桥沟美多了，就是需要走太远了，体力不够的还是选择双桥沟更好",
+          "likes": 6
+        },
+        {
+          "author": "邪恶母老虎",
+          "content": "姐妹你的帖子超有帮助 我完全按你的攻略来的",
+          "likes": 0
+        },
+        {
+          "author": "吉吉国王",
+          "content": "想问这两个沟，都有那个景区里面吧？",
+          "likes": 0
+        },
+        {
+          "author": "布鲁布鲁007",
+          "content": "请问按照这个两天的行程住宿有值得推荐的吗",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6b0d4ee5000000002a0117e0",
+      "title": "四姑娘山最全攻略",
+      "author": "蔚蓝天空的佳",
+      "likes": 51,
+      "category": "2天1晚",
+      "tags": [
+        "三沟一山",
+        "选沟"
+      ],
+      "summary": "三沟一山的总览：海子沟、长坪沟、双桥沟怎么选。作者用 4 天走完长坪 + 双桥，往返车票和门票都在携程买。",
+      "url": "https://www.xiaohongshu.com/explore/6b0d4ee5000000002a0117e0?xsec_token=ABDX461mWuZCC-JE5RoU0d35ClW2ZNjSEDsS918Lzp8C8=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b0d4ee5000000002a0117e0?type=normal",
+      "cover": "data/img/6b0d4ee5000000002a0117e0.jpg",
+      "gradient": [
+        "#7A6B5A",
+        "#C4B39B"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "库库吃饭",
+          "content": "最近都穿啥合适啊，打算这个月十二号左右去，但是要下雪[完啦R]",
+          "likes": 0
+        },
+        {
+          "author": "funnymore",
+          "content": "想问一下姐妹 双桥沟从上午十点到下午三点时间够吗？我是打算当天下午开车去猫鼻梁看日落",
+          "likes": 0
+        },
+        {
+          "author": "酒是老英雄",
+          "content": "请问一下春熙路的大巴上车点好找吗？打车的话是直接打到春熙路吗，万分感谢",
+          "likes": 0
+        },
+        {
+          "author": "Liz",
+          "content": "我准备月底去 不知道22公里能不能走下来 第一次去海拔这么高的地方 有点担心",
+          "likes": 0
+        },
+        {
+          "author": "running",
+          "content": "前天去的",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6ad45d1c0000000026023fdf",
+      "title": "⛰️四姑娘山两日游攻略（公共交通版）",
+      "author": "草莓甘露",
+      "likes": 837,
+      "category": "交通",
+      "tags": [
+        "新南门",
+        "班次",
+        "靠窗位"
+      ],
+      "summary": "公共交通实录：07:30 新南门大巴 68 元到双桥沟，返程 17:30 也是 68 元；去程坐左边能看四姑娘山全景。",
+      "url": "https://www.xiaohongshu.com/explore/6ad45d1c0000000026023fdf?xsec_token=AB-XGBUtrFRh5PDeZhFRrUSnJ7nGOpTjP2Kqvgd95w_Ug=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6ad45d1c0000000026023fdf?type=normal",
+      "cover": "data/img/6ad45d1c0000000026023fdf.jpg",
+      "gradient": [
+        "#4C6B7A",
+        "#8AA39B"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "草莓甘露",
+          "content": "双桥沟按网上推荐路线玩就行，以下地图来源小红书。推荐有时间玩一下漂流，值得体验～就是漂流没地方存东西，要把所有东西带在身上。",
+          "likes": 4
+        },
+        {
+          "author": "穜",
+          "content": "你好，请问一下第二天双桥沟的大巴车还是可以免费坐吗，在景区内就随时可以上大巴吗",
+          "likes": 0
+        },
+        {
+          "author": "AHUI",
+          "content": "宝子 ，你住景区里面有被查吗",
+          "likes": 0
+        },
+        {
+          "author": "橘色和海",
+          "content": "想问下有没有人知道 那如果玩完四姑娘山打算去毕棚沟也是有大巴吗？",
+          "likes": 1
+        },
+        {
+          "author": "我蔡我姬道",
+          "content": "一个人玩会有危险吗？听说有熊",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6aec7dee00000000190005ed",
+      "title": "四姑娘山Day1双桥沟 省力版",
+      "author": "陌雪",
+      "likes": 86,
+      "category": "2天1晚",
+      "tags": [
+        "省力",
+        "红杉林",
+        "时间线"
+      ],
+      "summary": "双桥沟省力时间线：7:30 春熙路发车，12:50 到，13 点入园直接坐观光车到红杉林（3840 米），再一路向下玩，少爬坡。",
+      "url": "https://www.xiaohongshu.com/explore/6aec7dee00000000190005ed?xsec_token=ABdtSPVDVipjHApv7gQyfJKR7JcBXylBUynqfRiM5lmps=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6aec7dee00000000190005ed?type=normal",
+      "cover": "data/img/6aec7dee00000000190005ed.jpg",
+      "gradient": [
+        "#B98A2E",
+        "#E0C48A"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "孤獨",
+          "content": "最晚幾點出溝？時間不會太趕嗎？",
+          "likes": 0
+        },
+        {
+          "author": "momo(不包含无效字符版)",
+          "content": "第二天直接返程了吗",
+          "likes": 0
+        },
+        {
+          "author": "荼必贝特儿",
+          "content": "住宿有推荐吗",
+          "likes": 0
+        },
+        {
+          "author": "十三月",
+          "content": "姐妹，漂流会不会湿衣服呀",
+          "likes": 0
+        },
+        {
+          "author": "momo",
+          "content": "来回累吗",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6ac224cc0000000014038318",
+      "title": "四姑娘山公共交通两日游",
+      "author": "任性的修小喵喵喵",
+      "likes": 277,
+      "category": "交通",
+      "tags": [
+        "直通车",
+        "春熙路"
+      ],
+      "summary": "直通车两日：春熙路 7:00 发车，12:00 到长坪沟、12:30 到双桥沟；氧气瓶提前带，候车点旁边卖得贵。",
+      "url": "https://www.xiaohongshu.com/explore/6ac224cc0000000014038318?xsec_token=ABT8uKEf88Nu1iX_gDXCOWmA3txTeJusf5jUsPiUn6qdk=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6ac224cc0000000014038318?type=normal",
+      "cover": null,
+      "gradient": [
+        "#3E7B6C",
+        "#93BFAF"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "烤冷面",
+          "content": "礼貌问下 为啥黄色软件比天府行便宜很多",
+          "likes": 1
+        },
+        {
+          "author": "碧落",
+          "content": "其实建议第二天晚上继续在长沟坪住，第二天早上再回成都吗？",
+          "likes": 0
+        },
+        {
+          "author": "梦的开始",
+          "content": "四姑娘那边回来晚上还有车票到成都吗，我也后天出发，差不多跟你一样的玩法，还说再住一晚",
+          "likes": 0
+        },
+        {
+          "author": "彩虹糖",
+          "content": "这俩沟景色雷同吗 有必要都去吗",
+          "likes": 0
+        },
+        {
+          "author": "momo",
+          "content": "你好请问这是几号的行程呀",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "69148e74000000001b026768",
+      "title": "🏔四姑娘山，穷人 solo 2 Day 攻略",
+      "author": "王二瓜儿-",
+      "likes": 450,
+      "category": "交通",
+      "tags": [
+        "一个人",
+        "大巴",
+        "小巴"
+      ],
+      "summary": "一个人两日：新南门 7:00 车票 88 元，返程 16:35 大巴 95 元；镇上有 10 元小巴往返沟口。",
+      "url": "https://www.xiaohongshu.com/explore/69148e74000000001b026768?xsec_token=ABnPzfQmOozQP5c9g3XldtcCfWW1xjfoUPop6iS3GVrnc=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/69148e74000000001b026768?type=normal",
+      "cover": "data/img/69148e74000000001b026768.jpg",
+      "gradient": [
+        "#5B6E8C",
+        "#A9BBD0"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "桐妹哼哼哈嘿",
+          "content": "这里好美",
+          "likes": 1
+        },
+        {
+          "author": "周日店长",
+          "content": "我想问，第一天双桥沟只玩了一下午能来得及吗",
+          "likes": 2
+        },
+        {
+          "author": "还在路上",
+          "content": "第二天徒步需要向导吗，我看小红书上说四姑娘山徒步必须要有向导",
+          "likes": 1
+        },
+        {
+          "author": "浮夕fx",
+          "content": "现在去是不是山上全是雪了",
+          "likes": 1
+        },
+        {
+          "author": "杨小欣",
+          "content": "女生可以按这个路线穷游？",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6ae01be0000000001703d3d8",
+      "title": "四姑娘山 低精力人打卡攻略",
+      "author": "好运好运~~",
+      "likes": 52,
+      "category": "2天1晚",
+      "tags": [
+        "低精力",
+        "漂流",
+        "直通车"
+      ],
+      "summary": "低精力打卡：往返景区直通车单程 60 多元，堵车时去 6 小时、回 5.5 小时；主要目标是双桥沟的漂流。",
+      "url": "https://www.xiaohongshu.com/explore/6ae01be0000000001703d3d8?xsec_token=ABCEw_LUT510RwDJZHGris4BVsnYyE1G4xf2evaalP5_0=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6ae01be0000000001703d3d8?type=normal",
+      "cover": null,
+      "gradient": [
+        "#8C5B4C",
+        "#C7A08F"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "爆爆猪",
+          "content": "姐妹，你从山顶玩到漂流大概用了多久",
+          "likes": 0
+        },
+        {
+          "author": "清棠cxd",
+          "content": "景区直通车去哪里买？",
+          "likes": 0
+        },
+        {
+          "author": "想喝奶茶了55",
+          "content": "宝宝你第二天 什么时候回来的 也是大巴吗？",
+          "likes": 0
+        },
+        {
+          "author": "腰臀比0.67绝世美女",
+          "content": "我的行程是两天四姑娘山，第一天早上成都出发，中午到，双桥沟一下午能逛完吗？第一晚建议住长坪沟么？看的头晕晕的，",
+          "likes": 0
+        },
+        {
+          "author": "蘑菇泡泡泡",
+          "content": "长坪沟有推荐的住宿吗",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6b1136810000000014018b5f",
+      "title": "第一次来四姑娘山，三条沟别选错",
+      "author": "螺丝穷游记",
+      "likes": 23,
+      "category": "门票",
+      "tags": [
+        "淡季票价",
+        "联票",
+        "12月"
+      ],
+      "summary": "12 月起执行淡季价：三沟联票 150 元、两沟联票 110 元，到 12 月 31 日，不含观光车。双桥沟 34.8 公里全程观光车，长坪沟前 8 公里坐车。",
+      "url": "https://www.xiaohongshu.com/explore/6b1136810000000014018b5f?xsec_token=ABed6gj9x6tLNs4t5GOj_jfYNbGCsIlLfPKkocsUNNJj4=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b1136810000000014018b5f?type=normal",
+      "cover": "data/img/6b1136810000000014018b5f.jpg",
+      "gradient": [
+        "#6B5B8C",
+        "#B4A6CE"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "不拉杆会死星人",
+          "content": "想问下up，月底26号一个人徒步长坪沟危险吗，要注意哪些啊",
+          "likes": 0
+        },
+        {
+          "author": "QQ小天地",
+          "content": "请问要穿什么衣服呀？羽绒服可以吗？",
+          "likes": 0
+        },
+        {
+          "author": "momo（努力赚钱版）",
+          "content": "怎么今天看还不是淡季价呀还是150",
+          "likes": 1
+        },
+        {
+          "author": "秦风书单",
+          "content": "开车打滑不",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "68984312000000002501d7c3",
+      "title": "四姑娘山三天两夜攻略（不自驾不报团）",
+      "author": "粉色飞行蜘蛛",
+      "likes": 822,
+      "category": "3天2晚",
+      "tags": [
+        "3天2晚",
+        "不报团",
+        "直通车"
+      ],
+      "summary": "三天两夜不自驾不报团：7:30 春熙路直通车，Day1 到镇上住下先不安排景区，Day2、Day3 分别玩双桥和长坪。",
+      "url": "https://www.xiaohongshu.com/explore/68984312000000002501d7c3?xsec_token=ABYM_GqH3A9WVU48fZWyz2Riqup1ApjHY6oAXLSwNriS4=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/68984312000000002501d7c3?type=normal",
+      "cover": "data/img/68984312000000002501d7c3.jpg",
+      "gradient": [
+        "#4E7356",
+        "#A3C09A"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "nono",
+          "content": "两个沟都去，不会觉得风景差不多吗？",
+          "likes": 1
+        },
+        {
+          "author": "或许在下个春天",
+          "content": "贝贝，大巴车在哪里订的呀？住宿我翻了一下评论区没有找到，可以麻烦你再重新发一次嘛",
+          "likes": 1
+        },
+        {
+          "author": "旋转牛马",
+          "content": "请问春熙路到双桥沟的直通车在哪个app买呀",
+          "likes": 1
+        },
+        {
+          "author": "Rainia666",
+          "content": "终于看到一个推荐双桥沟和长坪沟一个一天的了。网上大多都是当天下午就双桥沟，总觉得太赶了。",
+          "likes": 12
+        },
+        {
+          "author": "馥枝",
+          "content": "那个大巴会不会有人上来推销东西 导致拖时间呀",
+          "likes": 1
+        }
+      ]
+    },
+    {
+      "id": "6912a2db0000000007015088",
+      "title": "11.3四姑娘山二日游，已去魅，再也不会去了",
+      "author": "梧桐雨sunshine",
+      "likes": 2,
+      "category": "避坑",
+      "tags": [
+        "避坑",
+        "报团",
+        "导游"
+      ],
+      "summary": "报团踩坑记录：300 元的团拼了各种渠道的客人，导游一路 PUA 还强推藏餐晚会。自由行更省心。",
+      "url": "https://www.xiaohongshu.com/explore/6912a2db0000000007015088?xsec_token=ABIaInGPgutGJGICXZK18_1axIdWy50Pzc_SQbvrIP-vg=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6912a2db0000000007015088?type=normal",
+      "cover": "data/img/6912a2db0000000007015088.jpg",
+      "gradient": [
+        "#7A6B5A",
+        "#C4B39B"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "鱼鱼不吃鱼",
+          "content": "是这个旅游团不好，我去四姑娘山抱的自由团，导游就只把人送到景区然后结束再把人送回景区",
+          "likes": 2
+        }
+      ]
+    },
+    {
+      "id": "69fefda40000000035024b97",
+      "title": "建议全国景区向四姑娘山学习",
+      "author": "吴彦祖",
+      "likes": 167,
+      "category": "2天1晚",
+      "tags": [
+        "海子沟",
+        "徒步",
+        "高反"
+      ],
+      "summary": "海子沟徒步：门口到朝山坪往返 3 公里，高反明显可以骑马下山；景区栈道和救援点做得不错。",
+      "url": "https://www.xiaohongshu.com/explore/69fefda40000000035024b97?xsec_token=ABvi6NHYLvB3MI-cSdcM0njwbPRS2FL1SqDiqY322qsN8=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/69fefda40000000035024b97?type=normal",
+      "cover": "data/img/69fefda40000000035024b97.jpg",
+      "gradient": [
+        "#4C6B7A",
+        "#8AA39B"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "麦包包&汤圆",
+          "content": "哎，队友哦",
+          "likes": 0
+        },
+        {
+          "author": "Joe",
+          "content": "好家伙，刷到队友了",
+          "likes": 0
+        },
+        {
+          "author": "鴛鴦腸",
+          "content": "酷！",
+          "likes": 0
+        },
+        {
+          "author": "用户已注销",
+          "content": "长坪沟强度比较大",
+          "likes": 2
+        },
+        {
+          "author": "阳线",
+          "content": "解封了吗",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6b14b45b0000000025039942",
+      "title": "⚠️12月5日四姑娘山周末实况 ｜两周后才来吧",
+      "author": "食话实说",
+      "likes": 4,
+      "category": "12月实况",
+      "tags": [
+        "12月",
+        "实况",
+        "人少"
+      ],
+      "summary": "12 月 5 日周末实况：早上 9 点人不多、不用排队；但树已经枯了、雪还没下，建议再等两周再来。",
+      "url": "https://www.xiaohongshu.com/explore/6b14b45b0000000025039942?xsec_token=ABHHYZTwUNKhoh3j-rT_pFNgaoH7-5asmLXjRLVQNzxs0=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b14b45b0000000025039942?type=normal",
+      "cover": "data/img/6b14b45b0000000025039942.jpg",
+      "gradient": [
+        "#B98A2E",
+        "#E0C48A"
+      ],
+      "emoji": "📌",
+      "comments": []
+    },
+    {
+      "id": "6b080d45000000001603df6e",
+      "title": "四姑娘山12月起限时现在还赶得上吗",
+      "author": "阿漫的漫画日记",
+      "likes": 3,
+      "category": "门票",
+      "tags": [
+        "冬季时间",
+        "入园",
+        "公告"
+      ],
+      "summary": "12 月 1 日起冬季作息：双桥沟 8:30–15:00，长坪沟、海子沟 8:30–14:30，执行到 2027/3/31。三沟不封，但保护区内四类户外活动先停。",
+      "url": "https://www.xiaohongshu.com/explore/6b080d45000000001603df6e?xsec_token=ABFq9XQbE_aVJpEPRIcw9Opdfv3rTSliQybLfWgjS3LZg=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b080d45000000001603df6e?type=normal",
+      "cover": "data/img/6b080d45000000001603df6e.jpg",
+      "gradient": [
+        "#3E7B6C",
+        "#93BFAF"
+      ],
+      "emoji": "📌",
+      "comments": []
+    },
+    {
+      "id": "6b141aad00000000250390fe",
+      "title": "12.5 四姑娘山没有雪 真实照片 别信团",
+      "author": "之欧周",
+      "likes": 0,
+      "category": "避坑",
+      "tags": [
+        "雪况",
+        "避坑",
+        "漂流"
+      ],
+      "summary": "12 月 5 日实拍：这几天没下雪、雪化得差不多了，漂流还正常开。想看雪先打电话问民宿老板真实情况，别信团的宣传。",
+      "url": "https://www.xiaohongshu.com/explore/6b141aad00000000250390fe?xsec_token=ABHHYZTwUNKhoh3j-rT_pFNh29oiGo6xjVzxD6oYC8wbA=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b141aad00000000250390fe?type=normal",
+      "cover": null,
+      "gradient": [
+        "#5B6E8C",
+        "#A9BBD0"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "今天不吃巧克力🍫",
+          "content": "漂流明天是最后一天，今天问了工作人员",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6b157986000000002a01232c",
+      "title": "【山野66】2026.12.6 四姑娘山一日特种兵",
+      "author": "sure包子",
+      "likes": 0,
+      "category": "12月实况",
+      "tags": [
+        "一日游",
+        "双桥沟",
+        "观光车"
+      ],
+      "summary": "12 月 6 日成都当天往返：路上 9 小时、景区 5 小时，只有淡季才可行。双桥沟观光车路线：红杉林—布达拉峰—四姑娜措—撵鱼坝（漂流）—隆珠措—人参果坪。",
+      "url": "https://www.xiaohongshu.com/explore/6b157986000000002a01232c?xsec_token=ABjkUh--ny0D9MwJMsqspcOoEdo2XRKvX-u1YM1_7LuJM=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6b157986000000002a01232c?type=normal",
+      "cover": null,
+      "gradient": [
+        "#8C5B4C",
+        "#C7A08F"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "相当正经",
+          "content": "自己开车吗",
+          "likes": 0
+        },
+        {
+          "author": "淼了个淼",
+          "content": "姐妹，你的笑容可太明媚了，爱看",
+          "likes": 1
+        },
+        {
+          "author": "小林川西包车",
+          "content": "@川西@包车@8⃣️0⃣️0⃣️@天 @四姑娘山@ 理小路 @ 毕棚沟 @拼车@1⃣️3⃣️0⃣️ @包车@5⃣️0⃣️0⃣️ @包含@所有@费用",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "id": "6afd2ef5000000002b028b82",
+      "title": "🏔四姑娘山双桥沟攻略（秋冬季不徒步版）",
+      "author": "Ethenmaster.",
+      "likes": 244,
+      "category": "2天1晚",
+      "tags": [
+        "秋冬",
+        "票价",
+        "不徒步"
+      ],
+      "summary": "秋冬季双桥沟不徒步版：全价票 150（门票+观光车），学生 110；海拔 2900–3800 米，带氧气瓶。评论区补充 12/1 起淡季门票 50、观光车 70。",
+      "url": "https://www.xiaohongshu.com/explore/6afd2ef5000000002b028b82?xsec_token=ABcTIsupyhYbfETY5k_SKf92at9BbkLvndDVLFT5lVS88=&xsec_source=pc_search",
+      "appUrl": "xhsdiscover://item/6afd2ef5000000002b028b82?type=normal",
+      "cover": null,
+      "gradient": [
+        "#6B5B8C",
+        "#B4A6CE"
+      ],
+      "emoji": "📌",
+      "comments": [
+        {
+          "author": "Ethenmaster.",
+          "content": "小狗来咯",
+          "likes": 3
+        },
+        {
+          "author": "山海有成",
+          "content": "补一个官方新口径：12/1 起双桥沟入园从 8:00 改成 8:30–15:00（到明年 3/31），门票同期转淡季 50，观光车还是 70，按 8 点去会白等半小时。另外 12/1 起全保护区停登山露营攀岩徒步穿越，双桥沟是车行景区不受影响。",
+          "likes": 3
+        },
+        {
+          "author": "云0707（袜子专属版）",
+          "content": "博主你好，问下p11是在哪个景点呀",
+          "likes": 1
+        },
+        {
+          "author": "C.",
+          "content": "收到，秋假就去",
+          "likes": 0
+        },
+        {
+          "author": "🌔",
+          "content": "还有漂流么",
+          "likes": 0
+        }
+      ]
+    }
+  ]
+}
